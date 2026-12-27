@@ -21,9 +21,9 @@ If the recap has no clear problem statement, ask the user one question to confir
 
 1. Read the whole recap. Start with the problem, not the solution.
 2. Write the document in the template below, in this order.
-3. Give every requirement a number (R1, R2, ...) and a priority: Must, Should or Could.
+3. Give every requirement a number (R1, R2, ...) and a priority: Must, Should or Could. If the recap does not state a priority, mark it as proposed (for example, "Must (proposed)") so a human can confirm it.
 4. Write an acceptance check for every requirement. The check says how someone will confirm it works. These checks are what the testers and the business will use later.
-5. List open questions with a suggested owner for each.
+5. List open questions with a suggested owner from the attendee list, or write "Not stated" if no owner fits or attendees were not provided.
 
 ## Output format
 
@@ -34,6 +34,7 @@ If the recap has no clear problem statement, ask the user one question to confir
 5. **Constraints.** Data, access, governance, time.
 6. **Out of scope.** What we are not doing now.
 7. **Open questions.** Question and suggested owner.
+8. **Flagged for a human to decide.** Proposed priorities to confirm, any contradictions in the recap, and any dates or promises mentioned (listed without committing).
 
 ## Rules
 

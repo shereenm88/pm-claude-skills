@@ -6,11 +6,11 @@ A Skill is a folder with a `SKILL.md` file that teaches Claude how to do one job
 
 ## Skills in this repo
 
-| Skill | What it does |
-|---|---|
-| [`requirements-from-recap`](skills/requirements-from-recap/SKILL.md) | Turns a meeting recap into a requirements document in one fixed template, and marks anything not said as "Not stated" instead of guessing. |
-| [`stakeholder-approval-request`](skills/stakeholder-approval-request/SKILL.md) | Drafts the approval request for a requirements document, plus a reminder to send if nobody replies in a week. |
-| [`launch-readiness-check`](skills/launch-readiness-check/SKILL.md) | Checks a launch plan for a date you can defend, a limited rollout, a watch period, a sponsor and a way back. |
+| Skill | What it does | Example |
+|---|---|---|
+| [`requirements-from-recap`](skills/requirements-from-recap/SKILL.md) | Turns a meeting recap into a requirements document in one fixed template, and marks anything not said as "Not stated" instead of guessing. | [Example](skills/requirements-from-recap/example.md) |
+| [`stakeholder-approval-request`](skills/stakeholder-approval-request/SKILL.md) | Drafts the approval request for a requirements document, plus a reminder to send if nobody replies in a week. | [Example](skills/stakeholder-approval-request/example.md) |
+| [`launch-readiness-check`](skills/launch-readiness-check/SKILL.md) | Checks a launch plan for a date you can defend, a limited rollout, a watch period, a sponsor and a way back. | [Example](skills/launch-readiness-check/example.md) |
 
 ## How to use a Skill
 
@@ -24,13 +24,16 @@ Skills are plain text. Open `SKILL.md`, read it, and change it to fit your team 
 
 You do not need to code. If you have a task you do the same way every time, you can turn it into a Skill. Start with [CONTRIBUTING.md](CONTRIBUTING.md) and copy the [skill template](template/SKILL.md).
 
-Good first contributions: a retro summary, a user interview synthesis, a release notes writer, a roadmap update, a metrics review. Open an issue to claim one.
+Good first contributions: a retro summary, a user interview synthesis, a release notes writer, a roadmap update, a metrics review. Open or claim a [`good first skill` issue](https://github.com/shereenm88/pm-claude-skills/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+skill%22).
+
+Running a team session or meetup? See [Run a workshop with this repo](WORKSHOP.md) for a 60-minute plan.
 
 ## Rules of the road
 
 - Never put confidential company data, customer data or secrets in a Skill or an example.
 - Examples must be fictional.
 - A Skill should say what it will not do, and what it will flag for a human to decide.
+- Participation is governed by our [Code of Conduct](CODE_OF_CONDUCT.md).
 
 ## License
 
